@@ -4,6 +4,7 @@ import "./globals.css";
 import { TEXT } from "@/constants/text";
 import { Providers } from './providers';
 import { NavBar, Footer } from "../components";
+import { Analytics } from '@vercel/analytics/next';
 
 const geist = Geist({
   variable: "--font-geist-sans",
@@ -33,6 +34,7 @@ export default function RootLayout({
           {children}
           <Footer />
         </Providers>
+        <Analytics />
       </body>
     </html>
   );
